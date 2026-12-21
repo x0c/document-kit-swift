@@ -1,5 +1,9 @@
 # DocumentKit (`document-kit-swift`)
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 Shared Foundation-only Swift 6 document persistence, autosave, external-change sync, and conflict-resolution SDK for Apple platforms (macOS 15+ / iOS 18+).
 
 ## Components
